@@ -105,6 +105,7 @@ To reproduce, place `gym_churn_us.csv` alongside the revised notebook and run it
 ### 👤 Author
 
 **Juan Carlos Vértiz Millán**  
+
 *Business Operations & Analytics | Process Improvement | Data Analysis & Reporting*
 
 *Part of JC Insights | Personal Analytics Portfolio*
